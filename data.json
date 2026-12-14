@@ -4,7 +4,7 @@
   "html_head": "<meta name=\"google-site-verification\" content=\"zWDEoqAtZNXayk4TnyjfRPBAVvfun8PFgDg2qeIDHxk\" />\n<link rel=\"canonical\" href=\"https://dorkland-casino.nl/\">\n\n",
   "template": "tupchiy",
   "language_code": "nl-NL",
-  "allow_indexing": false,
+  "allow_indexing": true,
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": false,
@@ -582,8 +582,8 @@
     }
   ],
   "url": "dorkland-casino.nl",
-  "_generated_at": "2026-12-14T14:13:26.280Z",
+  "_generated_at": "2026-12-14T14:18:24.500Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-14T14:13:26.997Z",
-  "_deploy_trigger": "gcbxck"
+  "_last_deploy": "2026-12-14T14:18:26.925Z",
+  "_deploy_trigger": "7kylfx"
 }
